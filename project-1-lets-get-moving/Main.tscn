@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bwc4x4sarcbwu"]
+
+[ext_resource type="Texture2D" uid="uid://dwl6e60rovrvr" path="res://icon.svg" id="1_glv2v"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7rx1d"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_glv2v")
+}],
+"loop": 1,
+"name": &"Default Frame",
+"speed": 5.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=1945974713]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1240359595]
+position = Vector2(-2.2499847, 0.25)
+sprite_frames = SubResource("SpriteFrames_7rx1d")
+animation = &"Default Frame"

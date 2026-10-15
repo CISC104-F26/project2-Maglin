@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://cgnl8iemg6fj8"]
+
+[ext_resource type="Script" uid="uid://ckjjvwh6k3722" path="res://player3d.gd" id="1_gn0ur"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_nu7ll"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_nu7ll"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_7rx1d"]
+
+[sub_resource type="Environment" id="Environment_nu7ll"]
+background_mode = 1
+
+[node name="Part B" type="Node3D" unique_id=764402748]
+
+[node name="Player" type="MeshInstance3D" parent="." unique_id=999344312]
+mesh = SubResource("CapsuleMesh_nu7ll")
+script = ExtResource("1_gn0ur")
+movement_speed = null
+normal_speed = null
+sprint_speed = null
+
+[node name="Camera3D" type="Camera3D" parent="Player" unique_id=46615841]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0283816, 2.2157693)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=167587316]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4911346, 0, 0)
+mesh = SubResource("BoxMesh_nu7ll")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=1815068976]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7912774, 0.5577662, 0.8120055)
+mesh = SubResource("SphereMesh_7rx1d")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=247888574]
+environment = SubResource("Environment_nu7ll")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=606682431]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7878418, -0.3827417)

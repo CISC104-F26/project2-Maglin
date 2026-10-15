@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bfgwa5tahlf31"]
+
+[ext_resource type="Texture2D" uid="uid://dwl6e60rovrvr" path="res://icon.svg" id="1_kpjcp"]
+[ext_resource type="Script" uid="uid://cle1lgf8s7nfy" path="res://player.gd" id="2_kne1u"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_7rx1d"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_nu7ll"]
+
+[node name="Part A" type="Node2D" unique_id=644481653]
+
+[node name="Player" type="Sprite2D" parent="." unique_id=106206984]
+z_index = 1
+texture = ExtResource("1_kpjcp")
+script = ExtResource("2_kne1u")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=494354268]
+mesh = SubResource("SphereMesh_7rx1d")
+
+[node name="MeshInstance2D2" type="MeshInstance2D" parent="." unique_id=1238124809]
+mesh = SubResource("BoxMesh_nu7ll")

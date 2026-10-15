@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://bqfhw1lxwsk7y"]
+
+[ext_resource type="Texture2D" uid="uid://dwl6e60rovrvr" path="res://icon.svg" id="1_to4tk"]
+[ext_resource type="Script" uid="uid://cle1lgf8s7nfy" path="res://player.gd" id="2_0jsbj"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_7rx1d"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_nu7ll"]
+
+[node name="Part A" type="Node2D" unique_id=644481653]
+
+[node name="Player" type="Sprite2D" parent="." unique_id=106206984]
+z_index = 1
+texture = ExtResource("1_to4tk")
+script = ExtResource("2_0jsbj")
+
+[node name="Circle" type="MeshInstance2D" parent="." unique_id=494354268]
+position = Vector2(372.25027, 85.250015)
+scale = Vector2(133.65082, 131.50003)
+mesh = SubResource("SphereMesh_7rx1d")
+
+[node name="Square" type="MeshInstance2D" parent="." unique_id=1238124809]
+position = Vector2(108.62501, 188.875)
+scale = Vector2(-112.250015, 114.75)
+mesh = SubResource("BoxMesh_nu7ll")
